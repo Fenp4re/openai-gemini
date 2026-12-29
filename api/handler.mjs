@@ -9,6 +9,7 @@ export const config = {
   // Vercel Edge Network Regions
   // https://vercel.com/docs/regions#region-list
   regions: [
+    "iad1",
     "fra1"
   ],
 };
